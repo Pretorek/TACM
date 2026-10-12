@@ -1,0 +1,7 @@
+.DS_Store
+**/tmp/
+.claude/settings.local.json
+work/flows/.auto-run
+.obsidian/workspace*.json
+.obsidian/cache
+__pycache__/

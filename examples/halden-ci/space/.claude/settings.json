@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "ask": [
+      "Edit(/knowledge/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.claude/hooks/guard_knowledge.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

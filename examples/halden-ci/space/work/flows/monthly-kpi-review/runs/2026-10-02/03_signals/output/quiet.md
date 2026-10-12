@@ -1,0 +1,3 @@
+- Assembly first pass yield 🟢
+- Warehouse OTIF 🟢
+- Customer service resolution time 🟢, first contact resolution 🟢

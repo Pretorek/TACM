@@ -1,0 +1,2 @@
+- Assembly first pass yield 🟢
+- Warehouse OTIF 🟢
