@@ -1,36 +1,171 @@
-# TACM — Total Adaptive Context Methodology
+<p align="center">
+  <img src="assets/hero.jpg" alt="TACM — Your AI forgets. Your space doesn't." width="100%">
+</p>
 
-**A framework for working in symbiosis with AI. Build whatever you need: an analysis, a
-body of documentation, a research programme, a recurring report, a living convention,
-a whole application.**
+<p align="center">
+  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/built%20for-Claude%20Code-D97757?style=flat-square" alt="Built for Claude Code"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2DD4BF?style=flat-square" alt="Apache 2.0"></a>
+  <img src="https://img.shields.io/badge/python-3.9%2B-8B5CF6?style=flat-square" alt="Python 3.9+">
+  <img src="https://img.shields.io/badge/dependencies-zero-F59E0B?style=flat-square" alt="Zero dependencies">
+  <img src="https://img.shields.io/badge/version-1.0-E6EDF3?style=flat-square" alt="v1.0">
+</p>
 
-You bring judgement and goals. The AI brings a context that grows richer every session,
-stays connected, and tells you what to revisit when something changes.
-
-`v1.0` · for [Claude Code](https://claude.com/claude-code) · plain markdown, no database, no lock-in
-
-![One metric definition changes and TACM flags the nine files across two departments that were built on it](assets/impact-demo.gif)
-
-*One metric definition changes; a script finds the nine files in two departments built on it.
-From the [continuous-improvement example](examples/halden-ci/) — replay it with `examples/halden-ci/scenarios/play.sh 3`.*
+<p align="center">
+  <a href="#-quick-start">Quick start</a> ·
+  <a href="#-see-it-in-action">Demo</a> ·
+  <a href="#-a-real-space-end-to-end">Example</a> ·
+  <a href="#-faq">FAQ</a> ·
+  <a href="#-specification">Docs</a>
+</p>
 
 ---
 
-## Why
+<p align="center">
+  <img src="assets/how-it-works.jpg" alt="The original project knowledge flow that creates a full symbiosis between humans and AI. With TACM, every project, from research and scientific work and personal projects to application implementation, becomes a knowledge-building machine and a continuous growth engine. Material flows from sources/ into work/, where analyses run in rounds; at a save point you say yes and it becomes connected knowledge/, which feeds artifacts/ and gives context for the next round." width="100%">
+</p>
 
-Working with an AI agent on anything serious hits the same walls:
+<h3 align="center">Total Adaptive Context Methodology. Unstoppable.</h3>
 
-- **Every session starts from zero.** Yesterday's decisions live in a chat you will not reopen.
-- **Knowledge piles up, but does not connect.** Notes, exports and conclusions sit side by side; nobody knows what depends on what.
-- **Changes go unnoticed.** A regulation, a requirement or a hypothesis changes, and everything built on it quietly goes stale.
-- **The agent either reads too much or too little.** Dump everything into context and it gets lost; give it too little and it guesses.
+---
 
-TACM answers with a folder structure the agent can run, a knowledge graph a script can
-check, and a working rhythm in which the human decides and the agent proposes.
+## 🧩 The problem
 
-## How it works
+<p align="center">
+  <img src="assets/before-after.jpg" alt="Without TACM: every session starts from zero, notes don't connect, changes go stale silently. With TACM: it remembers, connects and flags exactly what changed." width="100%">
+</p>
 
-### One space, five zones
+Working with an AI agent on anything serious hits the same four walls:
+
+- 🔁 **Every session starts from zero.** Yesterday's decisions live in a chat you will never reopen.
+- 🧱 **Knowledge piles up, but does not connect.** Nobody knows what depends on what.
+- 🕳️ **Changes go unnoticed.** A regulation, a requirement or a hypothesis changes, and everything built on it quietly goes stale.
+- 🎯 **The agent reads too much or too little.** Dump everything in and it gets lost; give it too little and it guesses.
+
+TACM turns a plain folder into a **living space**: a structure the agent can run, a knowledge graph a script can check, and a rhythm in which **you decide and the agent proposes**.
+
+## 🎬 See it in action
+
+<p align="center">
+  <img src="assets/impact-demo.gif" alt="One metric definition changes and TACM flags the nine files across two departments that were built on it" width="100%">
+</p>
+
+<p align="center"><i>One metric definition changes. A script finds the <b>nine files in two departments</b> that were built on it.<br>
+Zero tokens spent on detection. The agent proposes fixes; you approve.</i></p>
+
+## ⚙️ How it works
+
+| | |
+|---|---|
+| **1 · Set up in three questions** | `/tacm setup` asks what you will do, for how long, and who you are. You get a complete proposal (profile, knowledge nodes, map, tools, first plan) and accept it with one click. |
+| **2 · Work in rounds** | The agent grills each topic in `work/`: overview → first principles → deep dive. No rushing to conclusions. |
+| **3 · Save with one *yes*** | At every save point the agent lists what goes where. You say yes; it writes, stamps the links and checks what the change affects. |
+| **4 · Pick up tomorrow** | `/close` writes a session note and a short brief. `/start` opens tomorrow exactly where you left off. |
+
+## 🌍 What you can build with it
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>🔬 Research</b><br>Literature → hypotheses → experiments → findings. A refuted hypothesis flags everything that stood on it.</td>
+    <td width="33%" valign="top"><b>🏗️ Applications</b><br>Processes → requirements → design → tests. A changed process flags the stories and the design built on it.</td>
+    <td width="33%" valign="top"><b>📈 Market watch</b><br>Observations stream in; the synthesis tells you when it's time to refresh.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>⚖️ Regulation &amp; compliance</b><br>A law or a standard changes; every interpretation and procedure based on it lights up.</td>
+    <td valign="top"><b>🏭 Operations &amp; quality</b><br>KPIs, pilots, standard work and an ISO evidence trail across many departments.</td>
+    <td valign="top"><b>📚 Living handbooks</b><br>Conventions and best practices that keep improving and stay verified.</td>
+  </tr>
+</table>
+
+Four building blocks (**chain**, **replication**, **stream**, **verification**) combine into a profile that fits *your* kind of work. A new combination becomes a new profile.
+
+## ✨ Why TACM
+
+| | |
+|---|---|
+| 🧠 **Remembers across sessions** | Session notes and a rebuilt brief. No more re-explaining yesterday. |
+| 🕸️ **Knowledge is a graph** | Typed relations (`based_on`, `implements`, `verifies`) with a hash of what each file saw. |
+| ⚡ **Catches change, for free** | Impact detection is a script, not an LLM: zero tokens, exact results. |
+| 🔥 **Grills before it saves** | Topics mature in rounds before they become knowledge. |
+| 🧭 **Knows instead of reading** | Maps first, then only what the task needs. `/start` reads small maps, not your whole space. |
+| ✋ **You stay in charge** | Nothing becomes knowledge without your *yes*, enforced by Claude Code permissions, not by a polite prompt. |
+| 🔧 **Reshapes itself** | `/tacm change` adds nodes or blocks and keeps the maps, links and your guide consistent. |
+| 🤖 **Grows into automation** | Repeatable work becomes a flow with gates, from every-step review to fully automatic, and it never writes knowledge on its own. |
+
+## 🚀 Quick start
+
+Requirements: [Claude Code](https://claude.com/claude-code) and Python 3.9+ (standard library only).
+
+```bash
+git clone https://github.com/Pretorek/TACM.git tacm
+cp -R tacm/template ~/spaces/my-space
+cd ~/spaces/my-space
+claude
+```
+
+Then, in Claude Code:
+
+```
+/tacm setup
+```
+
+Three questions, one preview, one click. The configurator builds the space and writes `GUIDE.md`, a guide to *your* space in *your* language. From then on, every day is the same:
+
+```
+/start   →   work   →   💾 save point   →   /close
+```
+
+## 🏭 A real space, end to end
+
+[`examples/halden-ci/`](examples/halden-ci/) is a fully configured space of an Operational Excellence team in a (fictional) manufacturer: three departments, six months of synthetic KPI data, pilots, standards and an ISO 9001 evidence trail. Replay three acts and watch the space react:
+
+| Act | What happens | What TACM flags |
+|---|---|---|
+| **1 · The month closes** | October KPIs arrive | 4 diagnoses written before the new data |
+| **2 · The pilot says no** | A pilot refutes a root cause | The opportunity built on it |
+| **3 · The definition changes** | OTIF is now measured at receipt | **9 files across 2 departments** |
+
+```bash
+examples/halden-ci/scenarios/play.sh 3
+```
+
+Read the full story in [WALKTHROUGH.md](examples/halden-ci/WALKTHROUGH.md).
+
+## ❓ FAQ
+
+<details>
+<summary><b>Is this RAG or a vector database?</b></summary>
+
+No. A space is plain markdown with frontmatter. The agent navigates small maps (`index.md` files, the knowledge map, the capability registry) and loads only what the task needs. No embeddings and no infrastructure.
+</details>
+
+<details>
+<summary><b>How many tokens does it cost?</b></summary>
+
+`/start` reads a handful of small maps and a brief of at most 100 lines, not your space. Impact detection (`tacm.py check`) is a Python script and costs zero tokens.
+</details>
+
+<details>
+<summary><b>Will the agent write things on its own?</b></summary>
+
+Not into `knowledge/`. Writes there go through Claude Code's own `ask` permission rules, so you see a prompt every time. Skills, connectors and external writes (Jira, Notion, mail) are always asked separately.
+</details>
+
+<details>
+<summary><b>Am I locked in?</b></summary>
+
+No. It's markdown, frontmatter and one standard-library Python script. Version 1.0 is built for Claude Code; a model-agnostic edition (`AGENTS.md` core with adapters) is on the roadmap.
+</details>
+
+<details>
+<summary><b>Do I need Obsidian?</b></summary>
+
+No, any editor works. [Obsidian](https://obsidian.md) is a nice optional viewer: say "yes" in the `/tacm setup` preview and the space gets settings that keep TACM's conventions (markdown links, `archive/` hidden from search, pasted images in `sources/attachments/`). Keep each space its own vault, because inside another vault Claude Code would also load that vault's `CLAUDE.md`. `.claude/` stays hidden in Obsidian, as all dot-folders do.
+</details>
+
+## 📖 Under the hood
+
+<details>
+<summary><b>Five zones and how knowledge flows</b></summary>
 
 ```mermaid
 flowchart LR
@@ -42,16 +177,13 @@ flowchart LR
     K -->|context for the next round| W
 ```
 
-Every space has the same five zones. What lives inside `knowledge/` — the **nodes** — is
-designed for your work: `markets` and `competitors` for competitive intelligence,
-`processes`, `requirements` and `design` for a product, `literature`, `hypotheses` and
-`findings` for research.
+Every space has the same five zones. What lives inside `knowledge/` (the **nodes**) is designed for your work: `markets` and `competitors` for competitive intelligence; `processes`, `requirements` and `design` for a product; `literature`, `hypotheses` and `findings` for research.
+</details>
 
-### Knowledge is a graph
+<details>
+<summary><b>The knowledge graph and impact analysis</b></summary>
 
-A single table in `knowledge/index.md` says which node reads from which, when to load it,
-and when it takes knowledge. Files say what they stand on (`based_on`, `implements`,
-`verifies`), with a hash of what they saw.
+A single table in `knowledge/index.md` says which node reads from which, when to load it, and when it takes knowledge. Files say what they stand on (`based_on`, `implements`, `verifies`), with a hash of what they saw.
 
 ```mermaid
 flowchart LR
@@ -66,11 +198,11 @@ flowchart LR
     style requirements fill:#fecaca,stroke:#b91c1c
 ```
 
-*A regulation in `domain` changes → `tacm.py check` flags the processes and requirements
-that were built on it. Detection is a script (zero tokens); the agent proposes fixes;
-you approve.*
+*A regulation in `domain` changes → `tacm.py check` flags the processes and requirements built on it.*
+</details>
 
-### A day in a space
+<details>
+<summary><b>A day in a space</b></summary>
 
 ```mermaid
 sequenceDiagram
@@ -88,86 +220,10 @@ sequenceDiagram
     You->>O: /close
     O->>S: session note · plan for tomorrow · brief rebuilt in background
 ```
+</details>
 
-## What makes it different
-
-| | TACM |
-|---|---|
-| **Adapts to the work** | Four building blocks — `chain`, `replication`, `stream`, `verification` — combine into profiles for products, portfolios, market watch, handbooks, research, testing, LLM pipelines. Your combination becomes a new profile. |
-| **Grills before it saves** | The agent works a topic in rounds — overview, first principles, deep dive — before proposing knowledge. Scaffolding nodes (`markets`, `decisions`) take drafts early; target nodes wait until the work is mature. |
-| **Knows instead of reading** | Maps first, then only what the task needs. `/start` reads seven small maps and notes, not your whole space. |
-| **Catches change** | Typed relations with hashes. A changed, refuted or newly observed fact flags exactly what depends on it. |
-| **Asks first** | One question per save point. Every skill, connector and tool is used only after you say yes (TACM's own checks run inside `/start`, `/close` and save points). Nothing becomes knowledge without your acceptance. |
-| **Remembers across sessions** | `/close` writes a session note and rebuilds a short brief; `/start` picks up where you left off. |
-| **Reshapes itself** | Missing a node or a block from another profile? `/tacm change` redesigns the space and keeps maps, links and your guide consistent. |
-| **Grows into automation** | Repeatable work becomes a flow: stages, gates, a final handoff. From every-step review to fully automatic, and never writing knowledge on its own. |
-
-## Quick start
-
-Requirements: [Claude Code](https://claude.com/claude-code), Python 3.9+ (standard library only).
-
-```bash
-git clone https://github.com/Pretorek/tacm.git tacm
-cp -R tacm/template ~/spaces/my-space
-cd ~/spaces/my-space
-claude
-```
-
-Then in Claude Code:
-
-```
-/tacm setup
-```
-
-Three questions — what you will do, one-off or long-term, your role and company — and
-at most one more. You get a full proposal (profile, nodes, map, capabilities, first plan)
-to accept or change. The configurator builds the space and writes `GUIDE.md`, a
-guide to *your* space in your language. From then on: `/start`, work, `/close`.
-
-## Browse it in Obsidian (optional)
-
-A space is plain markdown, so any editor works. We recommend [Obsidian](https://obsidian.md)
-(free, also for commercial use) for everyday browsing: folders, the rendered knowledge map,
-PDFs and images side by side. Say "yes" to Obsidian in the `/tacm setup` preview and the
-space gets settings that keep TACM's conventions: markdown links, `archive/` hidden from
-search and graph, pasted images in `sources/attachments/`.
-
-- `.claude/` stays hidden in Obsidian, as all dot-folders do; a community plugin that reveals hidden folders shows it.
-- Keep each space its own vault. Inside another vault, Claude Code would also load that vault's `CLAUDE.md`.
-
-## Example: a continuous-improvement department
-
-[`examples/halden-ci/`](examples/halden-ci/) is a fully configured space of an Operational
-Excellence team in a (fictional) manufacturer: three departments, six months of synthetic
-KPI data, pilots, standards and an ISO 9001 evidence trail. Three replayable acts show the
-space at work:
-
-| Act | Event | What `tacm.py check` flags |
-|---|---|---|
-| 1 · the month closes | October KPIs arrive | 4 diagnoses written before the new data |
-| 2 · the pilot says no | a pilot refutes a root cause | the opportunity built on it |
-| 3 · the definition changes | OTIF is now measured at receipt | 9 files across 2 departments |
-
-```bash
-examples/halden-ci/scenarios/play.sh 3
-```
-
-Read the story in [WALKTHROUGH.md](examples/halden-ci/WALKTHROUGH.md).
-
-## Commands
-
-| Command | What it does |
-|---|---|
-| `/start` | Opens a session: state, files to review, drafts, proposals from the plan. |
-| `/close` | Closes a session: leftovers, session note, plan for tomorrow, brief. |
-| `/tacm setup` | First configuration of a space. |
-| `/tacm change` | Reshapes nodes, map, profile or capabilities. |
-| `/tacm flow` | Designs a repeatable multi-stage flow. |
-| `/flow run <name>` · `/flow status` | Runs a flow · shows its last run. |
-
-Tool: `python3 capabilities/tools/tacm.py check | stamp | affects | map | drafts`.
-
-## What is in a space
+<details>
+<summary><b>What is in a space</b></summary>
 
 ```
 my-space/
@@ -184,33 +240,52 @@ my-space/
 ├── capabilities/          registry · tools/ · connectors/ · flows/
 └── .claude/               commands · skills · agents · rules · hooks · settings
 ```
+</details>
 
-## Specification
+<details>
+<summary><b>Commands</b></summary>
 
-The methodology lives where the agent reads it — inside the TACM skill of every space:
+| Command | What it does |
+|---|---|
+| `/start` | Opens a session: state, files to review, drafts, proposals from the plan. |
+| `/close` | Closes a session: leftovers, session note, plan for tomorrow, brief. |
+| `/tacm setup` | First configuration of a space. |
+| `/tacm change` | Reshapes nodes, map, profile or capabilities. |
+| `/tacm flow` | Designs a repeatable multi-stage flow. |
+| `/flow run <name>` · `/flow status` | Runs a flow · shows its last run. |
 
-- [Methodology](template/.claude/skills/shaping-tacm-spaces/references/methodology.md) — zones, nodes, map, relations, blocks, impact analysis, the orchestrator.
-- [Profiles](template/.claude/skills/shaping-tacm-spaces/references/profiles.md) — eight starter maps and how to compose your own.
-- [Flows](template/.claude/skills/shaping-tacm-spaces/references/flows.md) — stages, gates, HITL levels, triggers.
-- [Orchestrator](template/CLAUDE.md) — the rules the agent follows in every session.
+Tool: `python3 capabilities/tools/tacm.py check | stamp | affects | map | drafts`.
+</details>
 
-## Roadmap
+## 📐 Specification
 
-- **1.0** — Claude Code spaces: zones, knowledge graph with impact analysis, profiles, sessions, save points, configurator, flows.
-- **Next** — a model-agnostic edition (`AGENTS.md` core with adapters for other agents); richer document ingestion (manuals and specifications broken down into chapters readable by both the model and the human); advanced multi-stage workflows.
-- **For organisations** — guided implementations of TACM in teams and companies.
+The methodology lives where the agent reads it, inside the TACM skill of every space:
 
-## License
+- [Methodology](template/.claude/skills/shaping-tacm-spaces/references/methodology.md): zones, nodes, map, relations, blocks, impact analysis, the orchestrator.
+- [Profiles](template/.claude/skills/shaping-tacm-spaces/references/profiles.md): eight starter maps and how to compose your own.
+- [Flows](template/.claude/skills/shaping-tacm-spaces/references/flows.md): stages, gates, HITL levels, triggers.
+- [Orchestrator](template/CLAUDE.md): the rules the agent follows in every session.
 
-[Apache License 2.0](LICENSE) — free to use, change and build on, also commercially.
-Keep the [NOTICE](NOTICE) file in copies and forks. The license does not grant use of the
-names "TACM" or "Ingenious".
+## 🗺️ Roadmap
 
-Created by **Ingenious Damian Włodarczyk**. Guided implementations of TACM in teams and
-companies: Ingenious.
+- ✅ **1.0**: Claude Code spaces with zones, a knowledge graph with impact analysis, profiles, sessions, save points, a configurator and flows.
+- 🔜 **Next**: a model-agnostic edition (`AGENTS.md` core with adapters for other agents), richer document ingestion (manuals and specifications broken into chapters readable by both model and human), and advanced multi-stage workflows.
+- 🏢 **For organisations**: guided implementations of TACM in teams and companies.
 
-## Credits
+## 📄 License
+
+[Apache License 2.0](LICENSE): free to use, change and build on, also commercially. Keep the [NOTICE](NOTICE) file in copies and forks. The license does not grant use of the names "TACM" or "Ingenious".
+
+Created by **Ingenious Damian Włodarczyk**. Guided implementations of TACM in teams and companies: Ingenious.
+
+## 🙏 Credits
 
 TACM builds on two open ideas and goes its own way from both:
 [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) (folder structure as orchestration, staged context) and
 [Open Knowledge Format](https://github.com/GoogleCloudPlatform/open-knowledge-format) (knowledge as markdown with frontmatter, progressive disclosure, provenance).
+
+---
+
+<p align="center">
+  <b>If TACM saves you from starting from zero, give it a ⭐.</b> It helps others find it.
+</p>
