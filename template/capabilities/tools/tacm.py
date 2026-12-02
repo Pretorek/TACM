@@ -215,6 +215,11 @@ def rel(path: Path) -> str:
         return path.as_posix()
 
 
+def by_parts(paths) -> list[Path]:
+    """Case-sensitive order on every OS (Windows paths would otherwise compare case-insensitively)."""
+    return sorted(paths, key=lambda p: p.parts)
+
+
 def md_files(base: Path) -> list[Path]:
     """Markdown files under base, without index.md, skipping tool and dependency folders."""
     if not base.exists():
@@ -227,7 +232,7 @@ def md_files(base: Path) -> list[Path]:
         for name in filenames:
             if name.endswith(".md") and name != "index.md":
                 out.append(Path(dirpath) / name)
-    return sorted(out)
+    return by_parts(out)
 
 
 def all_files(base: Path) -> list[Path]:
@@ -240,7 +245,7 @@ def all_files(base: Path) -> list[Path]:
             if name in ("index.md", ".gitkeep", ".DS_Store"):
                 continue
             out.append(Path(dirpath) / name)
-    return sorted(out)
+    return by_parts(out)
 
 
 def knowledge_files() -> list[Path]:
@@ -760,7 +765,7 @@ def builds() -> list[dict]:
     base = ROOT / "builds"
     if not base.exists():
         return out
-    for manifest in sorted(base.glob("*/BUILD.md")):
+    for manifest in by_parts(base.glob("*/BUILD.md")):
         meta, _ = read_doc(manifest)
         out.append({"name": manifest.parent.name, "path": rel(manifest),
                     "title": meta.get("title") or manifest.parent.name,
@@ -778,7 +783,7 @@ def compute_status() -> dict:
     analyses = []
     work = ROOT / "work"
     if work.exists():
-        for a in sorted(work.glob("*/_analysis.md")):
+        for a in by_parts(work.glob("*/_analysis.md")):
             analyses.append(str(read_doc(a)[0].get("status") or "active"))
     flagged = result["flagged"]
     blds = builds()
@@ -956,7 +961,7 @@ def view_data() -> dict:
             hidden_in[p] = gid
     work = ROOT / "work"
     if work.exists():
-        for a in sorted(work.glob("*/_analysis.md")):
+        for a in by_parts(work.glob("*/_analysis.md")):
             add_group("work", "explore", "work · analyses", "work", 1)
             meta, _ = read_doc(a)
             groups["work"]["count"] += 1

@@ -17,7 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SPACE = HERE.parent / "space"
-ACTS = sorted(d for d in HERE.iterdir() if d.is_dir() and d.name.startswith("act"))
+ACTS = sorted((d for d in HERE.iterdir() if d.is_dir() and d.name.startswith("act")), key=lambda d: d.name)
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -33,7 +33,7 @@ def main() -> int:
         f"{i} = {title(a)}" for i, a in enumerate(ACTS, 1)))
     parser.add_argument("--resolved", action="store_true", help="also apply the review of this act")
     parser.add_argument("target", nargs="?", help="where to put the replayed space (default: a temp folder)")
-    args = parser.parse_args()
+    args = parser.parse_intermixed_args()
 
     target = Path(args.target).expanduser().resolve() if args.target else Path(tempfile.mkdtemp()) / HERE.parent.name
     if target.exists() and any(target.iterdir()):

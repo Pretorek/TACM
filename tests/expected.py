@@ -29,7 +29,7 @@ def tool(space: Path, *args: str) -> str:
 def outputs() -> dict[Path, str]:
     out: dict[Path, str] = {}
     for player in sorted(REPO.glob("examples/*/scenarios/play.py")):
-        acts = sorted(d for d in player.parent.iterdir() if d.is_dir() and d.name.startswith("act"))
+        acts = sorted((d for d in player.parent.iterdir() if d.is_dir() and d.name.startswith("act")), key=lambda d: d.name)
         for i, act in enumerate(acts, start=1):
             with tempfile.TemporaryDirectory() as tmp:
                 space = Path(tmp) / "space"
