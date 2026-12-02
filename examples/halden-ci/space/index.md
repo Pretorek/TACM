@@ -1,6 +1,8 @@
 ---
-tacm_version: "1.0"
+tacm_version: "1.1"
 profile: [chain, replication, stream, verification]
+language: en           # language the agent speaks here
+diagrams: on-request   # always | on-request
 ---
 
 # Operational Excellence — Halden Precision Group
@@ -14,3 +16,4 @@ Fictional company, synthetic data.
 * [knowledge](knowledge/index.md) - Metrics, methods, departments, opportunities, experiments, standards, decisions.
 * [artifacts](artifacts/index.md) - A3 reports and management review packs.
 * [capabilities](capabilities/index.md) - KPI calculator, impact check, A3 skill, monthly review flow, Microsoft 365.
+* [builds](builds/index.md) - Build: projects built on knowledge, here or in another repo.

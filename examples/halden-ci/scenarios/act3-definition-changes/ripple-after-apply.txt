@@ -1,0 +1,18 @@
+✎ knowledge/shared/metrics/otif.md  (changed)
+ ├─ 🔴 knowledge/customer-service/diagnosis/health.md  (based_on)
+ │  └─ ⚪ knowledge/opportunities/OPP-09-complaint-reasons.md  (based_on · draft)
+ ├─ 🔴 knowledge/warehouse/diagnosis/health.md  (based_on)
+ ├─ 🔴 knowledge/warehouse/measurements/2026-04.md  (based_on)
+ │  ├─ ⚪ knowledge/warehouse/diagnosis/root-cause-label-print.md  (based_on · draft)
+ │  │  ├─ ⚪ knowledge/experiments/EXP-04-reprint-labels.md  (verifies · draft)
+ │  │  └─ ⚪ knowledge/opportunities/OPP-07-picking-errors.md  (based_on)
+ │  │     └─ ⚪ knowledge/experiments/EXP-03-look-alike-parts.md  (based_on)
+ │  └─ ⚪ knowledge/warehouse/diagnosis/root-cause-look-alike-parts.md  (based_on · refuted)
+ ├─ 🔴 knowledge/warehouse/measurements/2026-05.md  (based_on)
+ ├─ 🔴 knowledge/warehouse/measurements/2026-06.md  (based_on)
+ ├─ 🔴 knowledge/warehouse/measurements/2026-07.md  (based_on)
+ ├─ 🔴 knowledge/warehouse/measurements/2026-08.md  (based_on)
+ ├─ 🔴 knowledge/warehouse/measurements/2026-09.md  (based_on)
+ └─ 🔴 knowledge/warehouse/measurements/2026-10.md  (based_on)
+
+🔴 review now · ⚪ follows if the parent changes after its review

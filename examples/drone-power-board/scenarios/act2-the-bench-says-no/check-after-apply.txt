@@ -1,0 +1,8 @@
+TACM check: 3 file link(s) to review
+
+## Needs review: upstream refuted (3)
+- artifacts/design-summary.md --based_on--> knowledge/components/claim-one-pair-per-phase.md  (refuted)
+- builds/power-board/BUILD.md --based_on--> knowledge/components/claim-one-pair-per-phase.md  (refuted)
+- builds/power-board/design-notes.md --based_on--> knowledge/components/claim-one-pair-per-phase.md  (refuted)
+
+See who is affected: python3 capabilities/tools/tacm.py ripple

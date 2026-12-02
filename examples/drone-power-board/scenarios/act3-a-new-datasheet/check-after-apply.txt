@@ -1,0 +1,9 @@
+TACM check: 2 file link(s) to review
+
+## Needs review: upstream changed (1)
+- knowledge/learnings/thermal.md --based_on--> knowledge/observations/  (stream: 2 newer file(s))
+
+## Needs review: upstream has a newer version (1)
+- knowledge/components/mosfets.md --based_on--> sources/papers/2026-11-02-nx60r16-datasheet-rev-b.md  (newer: sources/papers/2026-11-20-nx60r16-datasheet-rev-c.md)
+
+See who is affected: python3 capabilities/tools/tacm.py ripple

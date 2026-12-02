@@ -1,0 +1,7 @@
+✎ knowledge/components/claim-one-pair-per-phase.md  (refuted)
+ ├─ ⚪ knowledge/tests/TEST-01-thermal-continuous.md  (verifies)
+ ├─ 🔴 artifacts/design-summary.md  (based_on)
+ ├─ 🔴 builds/power-board/BUILD.md  (based_on)
+ └─ 🔴 builds/power-board/design-notes.md  (based_on)
+
+🔴 review now · ⚪ follows if the parent changes after its review

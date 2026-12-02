@@ -1,0 +1,5 @@
+✎ knowledge/warehouse/diagnosis/root-cause-look-alike-parts.md  (refuted)
+ ├─ ⚪ knowledge/experiments/EXP-03-look-alike-parts.md  (verifies)
+ └─ 🔴 knowledge/opportunities/OPP-07-picking-errors.md  (based_on)
+
+🔴 review now · ⚪ follows if the parent changes after its review

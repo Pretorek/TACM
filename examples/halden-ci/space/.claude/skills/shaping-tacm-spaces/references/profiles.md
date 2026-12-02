@@ -10,12 +10,15 @@ Contents
 7. Tech / IT analysis
 8. Full-stack tester
 9. Code + LLM flow
-10. Composing a new profile
+10. Study
+11. Journal and watch
+12. Composing a new profile
 
 ---
 
 ## 1. How to use this catalogue
 
+Every space has the same folders; a profile only shapes the nodes inside `knowledge/`.
 Each profile is a starting point, not a mould. Rename nodes to the user's vocabulary,
 drop what they will not use, add what their work needs. Keep a space to roughly 4–9
 nodes at the start; it can grow through `/tacm change`.
@@ -111,7 +114,30 @@ Spec → code → runs and evaluations of an LLM pipeline.
 - `runs` — dated run notes · evals · early
 - `learnings` — synthesis over runs (links to `runs/`) · runs · matured
 
-## 10. Composing a new profile
+## 10. Study — `[chain, verification]`
+
+Learning a subject: a student, a self-learner, someone moving into a new field. Often ends
+in a build (a revision site, notes for others, a course).
+
+- `concepts` — definitions, models, rules, one per file · sources · early
+- `methods` — how problems of this kind are solved · concepts · matured
+- `exercises` — tasks with worked answers (`based_on` concepts and methods) · concepts, methods · early
+- `mistakes` — what went wrong and why (`verifies` an understanding; `refuted` when it was wrong) · exercises · early
+- `summaries` — the subject in my own words, per topic · concepts, methods · matured
+
+## 11. Journal and watch — `[stream]`
+
+Observing something over time: a child's development, one's health or training, a YouTube
+channel or a field. Usually no build; the user asks the space for advice and patterns.
+
+- `observations` — dated entries, one file each · sources · early
+- `patterns` — synthesis over observations (links to the `observations/` folder) · observations · matured
+- `advice` — what to try, with where it came from (`based_on` patterns or sources) · patterns · matured
+- `decisions` — what we decided to do and why · patterns, advice · early
+
+Privacy first: personal material stays in the space; no connector writes it anywhere.
+
+## 12. Composing a new profile
 
 When no profile fits, ask how knowledge lives, in plain words:
 - Does one thing derive from another down a line? → `chain`

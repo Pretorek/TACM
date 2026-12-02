@@ -5,3 +5,5 @@ TACM check: 4 file link(s) to review
 - knowledge/customer-service/diagnosis/health.md --based_on--> knowledge/customer-service/measurements/  (stream: 1 newer file(s))
 - knowledge/warehouse/diagnosis/health.md --based_on--> knowledge/warehouse/measurements/  (stream: 1 newer file(s))
 - knowledge/warehouse/diagnosis/root-cause-look-alike-parts.md --based_on--> knowledge/warehouse/measurements/  (stream: 2 newer file(s))
+
+See who is affected: python3 capabilities/tools/tacm.py ripple

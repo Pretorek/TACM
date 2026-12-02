@@ -1,0 +1,12 @@
+✎ knowledge/decisions/2026-10-03-battery-4s.md  (has a newer version)
+ ├─ 🔴 knowledge/components/mosfets.md  (based_on)
+ │  ├─ ⚪ knowledge/components/claim-one-pair-per-phase.md  (based_on)
+ │  │  ├─ ⚪ knowledge/tests/TEST-01-thermal-continuous.md  (verifies)
+ │  │  └─ ⚪ builds/power-board/design-notes.md  (based_on)
+ │  ├─ ⚪ artifacts/design-summary.md  (based_on)
+ │  └─ ⚪ builds/power-board/bom.md  (based_on)
+ ├─ 🔴 knowledge/requirements/power-budget.md  (based_on)
+ │  └─ ⚪ knowledge/components/bec-regulators.md  (based_on)
+ └─ 🔴 builds/power-board/BUILD.md  (based_on)
+
+🔴 review now · ⚪ follows if the parent changes after its review

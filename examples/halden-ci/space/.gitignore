@@ -5,3 +5,4 @@ work/flows/.auto-run
 .obsidian/workspace*.json
 .obsidian/cache
 __pycache__/
+.tacm/

@@ -3,3 +3,5 @@ __pycache__/
 WIP.md
 planer.md
 assets/_src/
+**/.tacm/
+.claude/settings.local.json
