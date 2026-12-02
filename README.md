@@ -2,287 +2,342 @@
   <img src="assets/hero.jpg" alt="TACM — Your AI forgets. Your space doesn't." width="100%">
 </p>
 
+<h3 align="center">Research anything. Know it's still true. Build on it, or just keep it.</h3>
+
 <p align="center">
+  <a href="https://github.com/Pretorek/TACM/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Pretorek/TACM/ci.yml?branch=main&style=flat-square&label=tests" alt="Tests"></a>
   <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/built%20for-Claude%20Code-D97757?style=flat-square" alt="Built for Claude Code"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2DD4BF?style=flat-square" alt="Apache 2.0"></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-8B5CF6?style=flat-square" alt="Python 3.9+">
   <img src="https://img.shields.io/badge/dependencies-zero-F59E0B?style=flat-square" alt="Zero dependencies">
-  <img src="https://img.shields.io/badge/version-1.0-E6EDF3?style=flat-square" alt="v1.0">
+  <img src="https://img.shields.io/badge/version-1.1-E6EDF3?style=flat-square" alt="v1.1">
 </p>
 
 <p align="center">
   <a href="#-quick-start">Quick start</a> ·
-  <a href="#-see-it-in-action">Demo</a> ·
-  <a href="#-a-real-space-end-to-end">Example</a> ·
-  <a href="#-faq">FAQ</a> ·
-  <a href="#-specification">Docs</a>
+  <a href="#-a-day-in-a-space">A day in a space</a> ·
+  <a href="#-examples">Examples</a> ·
+  <a href="docs/how-it-works.md">How it works</a> ·
+  <a href="#-faq">FAQ</a>
 </p>
 
 ---
+
+**TACM** (Total Adaptive Context Methodology) turns a plain folder into a living space for
+Claude Code. Pick any topic: a subject to learn, a field to research, a channel to follow, a
+product to build, a life to observe. You talk as in a chat; the space keeps what matters as
+connected knowledge, **knows when any of it stops being true**, and gives the agent exactly the
+context each task needs. When you're ready, knowledge becomes something built, in the same
+folder or in another repository.
 
 <p align="center">
-  <img src="assets/how-it-works.jpg" alt="The original project knowledge flow that creates a full symbiosis between humans and AI. With TACM, every project, from research and scientific work and personal projects to application implementation, becomes a knowledge-building machine and a continuous growth engine. Material flows from sources/ into work/, where analyses run in rounds; at a save point you say yes and it becomes connected knowledge/, which feeds artifacts/ and gives context for the next round." width="100%">
+  <img src="assets/three-spheres.jpg" alt="Explore → Know → Build: sources and work rounds (Explore) become connected knowledge at a save point (Know), which becomes pages, reports, apps and boards (Build); knowledge gives context for the next round" width="100%">
 </p>
 
-<h3 align="center">Total Adaptive Context Methodology. Unstoppable.</h3>
+## ⚡ Why it is different
 
----
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🔴 Knowledge that knows when it stops being true
+
+Every file says what it stands on, with a hash of what it saw. Change one fact and a script
+lights up everything built on it, **all the way to what you built**. Zero tokens. Refuted
+claims and superseded sources flag their dependents too.
+
+</td>
+<td width="33%" valign="top">
+
+### 📦 Exactly the context a task needs
+
+`/start` reads a few small maps, not your space. Before a task, a **context pack** computed from
+the graph lists the files it needs within a token budget. A **receipt** at `/close` shows how
+little of the space a session had to read.
+
+</td>
+<td width="33%" valign="top">
+
+### 🧭 Explore → Know → Build, one folder
+
+Ask, paste links and videos, ask for research. Topics are grilled in rounds, saved with one
+*yes*, and can become a page, an app or a board, here or in **another repo that stays in step**.
+Or stay knowledge you ask for years.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%"><img src="assets/knowledge-truth.jpg" alt="Knowledge that knows when it stops being true: a changed decision flags the requirement and the design summary, then components and the build; tacm.py ripple shows the tree. A script, not a model. Zero tokens." width="100%"></td>
+<td width="50%"><img src="assets/context-pack.jpg" alt="Exactly the context a task needs: a lens picks 5 files out of the whole space into a context pack of about 2.4k tokens; the session receipt shows 4% of the space was read." width="100%"></td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="assets/live-map.png" alt="The live map of a TACM space: Explore, Know and Build columns, every file coloured by state, files that need review in red" width="100%">
+</p>
+<p align="center"><i>The live map (<code>space.html</code>): every file coloured by state, edges for what stands on what.<br>
+Hover a file to see its whole chain; ⚡ Ripple shows everything an open change affects. Generated by a script, zero tokens.</i></p>
 
 ## 🧩 The problem
 
 <p align="center">
-  <img src="assets/before-after.jpg" alt="Without TACM: every session starts from zero, notes don't connect, changes go stale silently. With TACM: it remembers, connects and flags exactly what changed." width="100%">
+  <img src="assets/before-after.jpg" alt="Without TACM: every session starts from zero, notes don't connect, what you built goes stale silently. With TACM: picks up where you left off, knowledge is connected, flags exactly what changed, down to the build." width="100%">
 </p>
 
 Working with an AI agent on anything serious hits the same four walls:
 
 - 🔁 **Every session starts from zero.** Yesterday's decisions live in a chat you will never reopen.
-- 🧱 **Knowledge piles up, but does not connect.** Nobody knows what depends on what.
-- 🕳️ **Changes go unnoticed.** A regulation, a requirement or a hypothesis changes, and everything built on it quietly goes stale.
+- 🧱 **Knowledge piles up but does not connect.** Nobody knows what depends on what.
+- 🕳️ **Changes go unnoticed.** A requirement, a source or a hypothesis changes, and everything
+  built on it, including the code, the document or the board, quietly goes stale.
 - 🎯 **The agent reads too much or too little.** Dump everything in and it gets lost; give it too little and it guesses.
 
-TACM turns a plain folder into a **living space**: a structure the agent can run, a knowledge graph a script can check, and a rhythm in which **you decide and the agent proposes**.
+## 🚀 Quick start
 
-## 🎬 See it in action
+You need [Claude Code](https://claude.com/claude-code) and Python 3.9+ (standard library only).
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Pretorek/TACM/main/install.sh | bash -s -- ~/spaces/my-space
+```
+
+<details>
+<summary>Windows, or prefer a clone</summary>
+
+```bash
+git clone https://github.com/Pretorek/TACM.git
+python3 TACM/install.py new ~/spaces/my-space --git
+```
+Windows notes and upgrades: [docs/getting-started.md](docs/getting-started.md).
+</details>
+
+Then open it in Claude Code and shape it in three questions:
+
+```bash
+cd ~/spaces/my-space && claude
+```
+```
+/tacm setup
+```
+
+The configurator asks what you will do, for how long and who you are; proposes the tools that
+would help; shows one preview; and builds the space with a guide in your language. From then on:
+
+```
+/start   →   just talk   →   💾 save points   →   /close
+```
+
+## 🗓️ A day in a space
+
+```
+❯ /start
+
+📍 Drone power board — 6S decided; what stood on 4S needs a look
+   ├ EXPLORE  8 sources · 1 analysis active · 2 tasks in Now
+   ├ KNOW     15 files in 7 nodes · ⚠️ 2 to review
+   └ BUILD    1 artifact · power-board · 🔗 1 affected
+
+⚡ What changed
+✎ knowledge/decisions/2026-10-03-battery-4s.md  (has a newer version)
+ ├─ 🔴 knowledge/components/mosfets.md  (based_on)
+ │  ├─ ⚪ artifacts/design-summary.md  (based_on)
+ │  └─ ⚪ builds/power-board/bom.md  (based_on)
+ ├─ 🔴 knowledge/requirements/power-budget.md  (based_on)
+ └─ 🔴 builds/power-board/BUILD.md  (based_on)
+
+Next:
+1. Review the power budget for 6S                    📦 10 files, ~2.5k tokens
+2. Check the MOSFET choice at 6S, then the BOM
+3. Run TEST-01 on the rev A prototype (8 Nov)
+
+🧰 web search · yt-dlp · mermaid      💡 none needed for these
+🗺️ Live map: space.html
+
+💬 Just talk: ask, paste a link or a video, ask for research. I save what is worth keeping, always after your yes.
+```
+
+Then you just work. Paste a video and it is transcribed into `sources/video/`; ask "why did the
+FET overheat?" and the answer comes from knowledge, with the files it used. When something is
+decided, one list, one question:
+
+```
+💾 Save point — MOSFET choice
+  sources/video/2026-11-03-esc-teardown.md        ← new: teardown transcript
+  knowledge/components/mosfets.md                 ← reviewed: 40 V parts for 6S
+  builds/power-board/bom.md                       ← updated: Q1–Q12 part number
+Save? [Yes] [Change] [Not now]
+```
+
+And `/close` ends with a receipt:
+
+```
+🧾 Session receipt
+   Read    9 file(s) · ~6.1k tokens · 4% of the space (~152k)
+   Wrote   knowledge 2 │ work 1 │ sources 1 │ builds 1 │ sessions 1
+   Graph   ⚠️ 0 to review · 📝 2 draft(s) · 25 knowledge file(s)
+```
+
+## 🌍 One method, any topic
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><b>🎓 Learning</b><br>Concepts, exercises, mistakes, your own summaries; diagrams after every round. Then build a revision site from it.</td>
+    <td width="33%" valign="top"><b>🔬 Research</b><br>Literature → hypotheses → experiments → findings. A refuted hypothesis flags everything that stood on it.</td>
+    <td width="33%" valign="top"><b>🔧 Hardware and software</b><br>Requirements → decisions → design; the build lives in <code>builds/</code> or another repo and lights up when its knowledge changes.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>📺 Following a field</b><br>Videos, articles, releases stream in; the synthesis tells you when it is time to refresh.</td>
+    <td valign="top"><b>⚖️ Regulation and operations</b><br>A law, a standard or a metric definition changes; every interpretation, procedure and report built on it lights up.</td>
+    <td valign="top"><b>📓 Journals</b><br>Observations of a child's progress, your training or health; ask for patterns and advice after <code>/start</code>. Nothing leaves the folder.</td>
+  </tr>
+</table>
+
+The folders are always the same. Setup designs the knowledge inside them in your words, from
+four building blocks (**chain**, **replication**, **stream**, **verification**).
+
+## 🎬 Examples
 
 <p align="center">
   <img src="assets/impact-demo.gif" alt="One metric definition changes and TACM flags the nine files across two departments that were built on it" width="100%">
 </p>
 
-<p align="center"><i>One metric definition changes. A script finds the <b>nine files in two departments</b> that were built on it.<br>
-Zero tokens spent on detection. The agent proposes fixes; you approve.</i></p>
+| Example | What it shows | Replay |
+|---|---|---|
+| [**Drone power board**](examples/drone-power-board/) | A hobbyist learns power electronics, researches from datasheets and videos, and builds a board. Explore → Know → Build, with the build flagged when a decision changes. | `python3 examples/drone-power-board/scenarios/play.py 1` |
+| [**Halden CI**](examples/halden-ci/) | An operational-excellence team across three departments: KPIs, pilots, standards, an ISO 9001 trail. One metric definition flags nine files in two departments. | `python3 examples/halden-ci/scenarios/play.py 3` |
+
+Each example has a narrative walkthrough and three acts you can replay; every output in them
+comes from the files.
 
 ## ⚙️ How it works
 
 | | |
 |---|---|
-| **1 · Set up in three questions** | `/tacm setup` asks what you will do, for how long, and who you are. You get a complete proposal (profile, knowledge nodes, map, tools, first plan) and accept it with one click. |
-| **2 · Work in rounds** | The agent grills each topic in `work/`: overview → first principles → deep dive. No rushing to conclusions. |
-| **3 · Save with one *yes*** | At every save point the agent lists what goes where. You say yes; it writes, stamps the links and checks what the change affects. |
-| **4 · Pick up tomorrow** | `/close` writes a session note and a short brief. `/start` opens tomorrow exactly where you left off. |
-
-## 🌍 What you can build with it
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><b>🔬 Research</b><br>Literature → hypotheses → experiments → findings. A refuted hypothesis flags everything that stood on it.</td>
-    <td width="33%" valign="top"><b>🏗️ Applications</b><br>Processes → requirements → design → tests. A changed process flags the stories and the design built on it.</td>
-    <td width="33%" valign="top"><b>📈 Market watch</b><br>Observations stream in; the synthesis tells you when it's time to refresh.</td>
-  </tr>
-  <tr>
-    <td valign="top"><b>⚖️ Regulation &amp; compliance</b><br>A law or a standard changes; every interpretation and procedure based on it lights up.</td>
-    <td valign="top"><b>🏭 Operations &amp; quality</b><br>KPIs, pilots, standard work and an ISO evidence trail across many departments.</td>
-    <td valign="top"><b>📚 Living handbooks</b><br>Conventions and best practices that keep improving and stay verified.</td>
-  </tr>
-</table>
-
-Four building blocks (**chain**, **replication**, **stream**, **verification**) combine into a profile that fits *your* kind of work. A new combination becomes a new profile.
-
-## ✨ Why TACM
-
-| | |
-|---|---|
-| 🧠 **Remembers across sessions** | Session notes and a rebuilt brief. No more re-explaining yesterday. |
+| 🧠 **Remembers across sessions** | Session notes and a rebuilt brief; `/start` opens exactly where you left off. |
 | 🕸️ **Knowledge is a graph** | Typed relations (`based_on`, `implements`, `verifies`) with a hash of what each file saw. |
-| ⚡ **Catches change, for free** | Impact detection is a script, not an LLM: zero tokens, exact results. |
-| 🔥 **Grills before it saves** | Topics mature in rounds before they become knowledge. |
-| 🧭 **Knows instead of reading** | Maps first, then only what the task needs. `/start` reads small maps, not your whole space. |
-| ✋ **You stay in charge** | Nothing becomes knowledge without your *yes*, enforced by Claude Code permissions, not by a polite prompt. |
-| 🔧 **Reshapes itself** | `/tacm change` adds nodes or blocks and keeps the maps, links and your guide consistent. |
-| 🤖 **Grows into automation** | Repeatable work becomes a flow with gates, from every-step review to fully automatic, and it never writes knowledge on its own. |
+| ⚡ **Catches change, for free** | `check` and `ripple` are a script: exact, instant, zero tokens. |
+| 🔥 **Grills before it saves** | Overview → first principles → deep dive, in rounds, before anything becomes knowledge. |
+| 🧰 **Proposes its tools** | Setup and `/start` say which tools and skills would help and how to add them. |
+| ✋ **You stay in charge** | Nothing becomes knowledge without your yes, enforced by Claude Code permissions and hooks. |
+| 🔧 **Reshapes itself** | `/tacm change` adds nodes or blocks and keeps maps, links and your guide consistent. |
+| 🤖 **Grows into automation** | Repeatable work becomes a flow with gates; it never writes knowledge on its own. |
 
-## 🚀 Quick start
+Read more: [How it works](docs/how-it-works.md) · [Getting started](docs/getting-started.md) ·
+[Reference](docs/reference.md) · [Comparison](docs/comparison.md) ·
+[Methodology](template/.claude/skills/shaping-tacm-spaces/references/methodology.md)
 
-Requirements: [Claude Code](https://claude.com/claude-code) and Python 3.9+ (standard library only).
+## ⌨️ Commands
 
-```bash
-git clone https://github.com/Pretorek/TACM.git tacm
-cp -R tacm/template ~/spaces/my-space
-cd ~/spaces/my-space
-claude
-```
+| In Claude Code | |
+|---|---|
+| `/start` · `/close` | Open and close a session. |
+| `/tacm setup` · `change` · `flow` · `build` | Shape the space, design a flow, start a build. |
+| `/flow run <name>` · `/flow status` | Run a flow, see its last run. |
 
-Then, in Claude Code:
-
-```
-/tacm setup
-```
-
-Three questions, one preview, one click. The configurator builds the space and writes `GUIDE.md`, a guide to *your* space in *your* language. From then on, every day is the same:
-
-```
-/start   →   work   →   💾 save point   →   /close
-```
-
-## 🏭 A real space, end to end
-
-[`examples/halden-ci/`](examples/halden-ci/) is a fully configured space of an Operational Excellence team in a (fictional) manufacturer: three departments, six months of synthetic KPI data, pilots, standards and an ISO 9001 evidence trail. Replay three acts and watch the space react:
-
-| Act | What happens | What TACM flags |
-|---|---|---|
-| **1 · The month closes** | October KPIs arrive | 4 diagnoses written before the new data |
-| **2 · The pilot says no** | A pilot refutes a root cause | The opportunity built on it |
-| **3 · The definition changes** | OTIF is now measured at receipt | **9 files across 2 departments** |
-
-```bash
-examples/halden-ci/scenarios/play.sh 3
-```
-
-Read the full story in [WALKTHROUGH.md](examples/halden-ci/WALKTHROUGH.md).
+| `python3 capabilities/tools/tacm.py` | zero tokens |
+|---|---|
+| `status` · `statusline` · `view` | The three spheres, the status line, the live map. |
+| `check` · `ripple` · `affects` · `drafts` | What changed and who is affected. |
+| `context "<task>"` | The files a task needs, within a token budget. |
+| `stamp` · `map` · `receipt` · `doctor` | Housekeeping. |
 
 ## ❓ FAQ
 
 <details>
+<summary><b>How is this different from an LLM wiki (Karpathy's pattern) or a memory layer?</b></summary>
+
+An LLM wiki lets the model write and periodically "lint" pages; memory layers store facts for
+retrieval. TACM keeps knowledge as plain markdown too, but every file declares what it stands
+on, so **a script** (not a model) knows what a change makes stale, including refuted claims,
+superseded sources, streams and the things you built. You accept every save. See
+[docs/comparison.md](docs/comparison.md).
+</details>
+
+<details>
 <summary><b>Is this RAG or a vector database?</b></summary>
 
-No. A space is plain markdown with frontmatter. The agent navigates small maps (`index.md` files, the knowledge map, the capability registry) and loads only what the task needs. No embeddings and no infrastructure.
+No. Plain markdown with frontmatter. The agent navigates small maps and context packs computed
+from the graph. No embeddings, no services.
 </details>
 
 <details>
 <summary><b>How many tokens does it cost?</b></summary>
 
-`/start` reads a handful of small maps and a brief of at most 100 lines, not your space. Impact detection (`tacm.py check`) is a Python script and costs zero tokens.
+`/start` reads a handful of small maps and a brief of at most 100 lines. Detection, ripple,
+context packs, the status line, the live map and the receipt are a Python script: zero tokens.
+The receipt shows what each session actually read.
 </details>
 
 <details>
 <summary><b>Will the agent write things on its own?</b></summary>
 
-Not into `knowledge/`. Writes there go through Claude Code's own `ask` permission rules, so you see a prompt every time. Skills, connectors and external writes (Jira, Notion, mail) are always asked separately.
+Not into `knowledge/`: edits there go through Claude Code's `ask` permission, and a hook denies
+them while a flow runs unattended. Tools, connectors and writes outside the space (Notion, Jira,
+email) are always asked separately.
+</details>
+
+<details>
+<summary><b>Can I use it with an existing code repository?</b></summary>
+
+Yes. Keep the space as the knowledge of the project and link the repository as a build:
+`/tacm build` → "another repository". The space checks the build; the repository's `CLAUDE.md`
+points back to the space for context packs and checks.
+</details>
+
+<details>
+<summary><b>Does it work on Windows and in the desktop app?</b></summary>
+
+Yes: the tool, the hooks and the installer are standard-library Python, tested on Linux, macOS
+and Windows. The live map opens in any browser and in the Claude app's browser pane. The status
+line is a terminal feature.
 </details>
 
 <details>
 <summary><b>Am I locked in?</b></summary>
 
-No. It's markdown, frontmatter and one standard-library Python script. Version 1.0 is built for Claude Code; a model-agnostic edition (`AGENTS.md` core with adapters) is on the roadmap.
+No. Markdown, frontmatter and one Python script. 1.1 is built for Claude Code; a model-agnostic
+edition is on the roadmap.
 </details>
 
 <details>
 <summary><b>Do I need Obsidian?</b></summary>
 
-No, any editor works. [Obsidian](https://obsidian.md) is a nice optional viewer: say "yes" in the `/tacm setup` preview and the space gets settings that keep TACM's conventions (markdown links, `archive/` hidden from search, pasted images in `sources/attachments/`). Keep each space its own vault, because inside another vault Claude Code would also load that vault's `CLAUDE.md`. `.claude/` stays hidden in Obsidian, as all dot-folders do.
+No. `space.html` is the built-in view, and any editor works. Obsidian is an optional viewer:
+say "yes" in the setup preview to get settings that keep TACM's conventions.
 </details>
-
-## 📖 Under the hood
-
-<details>
-<summary><b>Five zones and how knowledge flows</b></summary>
-
-```mermaid
-flowchart LR
-    S[("sources/<br/>material as received")] --> W["work/<br/>analyses in rounds<br/>+ plan"]
-    W -->|save point<br/>you say yes| K["knowledge/<br/>accepted, connected<br/>nodes"]
-    K --> A["artifacts/<br/>documents, diagrams,<br/>reports, code"]
-    K -.->|outdated| X[("archive/")]
-    W -.->|drafts done| X
-    K -->|context for the next round| W
-```
-
-Every space has the same five zones. What lives inside `knowledge/` (the **nodes**) is designed for your work: `markets` and `competitors` for competitive intelligence; `processes`, `requirements` and `design` for a product; `literature`, `hypotheses` and `findings` for research.
-</details>
-
-<details>
-<summary><b>The knowledge graph and impact analysis</b></summary>
-
-A single table in `knowledge/index.md` says which node reads from which, when to load it, and when it takes knowledge. Files say what they stand on (`based_on`, `implements`, `verifies`), with a hash of what they saw.
-
-```mermaid
-flowchart LR
-    src[(sources)] --> domain
-    domain --> processes
-    processes --> requirements
-    domain --> requirements
-    requirements --> design
-    requirements --> tests
-    style domain fill:#fde68a,stroke:#b45309
-    style processes fill:#fecaca,stroke:#b91c1c
-    style requirements fill:#fecaca,stroke:#b91c1c
-```
-
-*A regulation in `domain` changes → `tacm.py check` flags the processes and requirements built on it.*
-</details>
-
-<details>
-<summary><b>A day in a space</b></summary>
-
-```mermaid
-sequenceDiagram
-    actor You
-    participant O as Orchestrator (Claude Code)
-    participant S as Space (files)
-    You->>O: /start
-    O->>S: read maps, brief, plan · run impact check
-    O-->>You: state · ⚠️ 2 files to review · proposals
-    You->>O: let's analyse the settlement process
-    O->>S: rounds in work/settlement/ (overview → first principles → deep dive)
-    O-->>You: 💾 save point: 3 files → knowledge, plan updated. Save?
-    You->>O: yes
-    O->>S: write · stamp links · check impact
-    You->>O: /close
-    O->>S: session note · plan for tomorrow · brief rebuilt in background
-```
-</details>
-
-<details>
-<summary><b>What is in a space</b></summary>
-
-```
-my-space/
-├── CLAUDE.md              orchestrator: how the agent works here
-├── GUIDE.md               your guide (written by /tacm setup)
-├── index.md               space map + profile
-├── NOTES.md               durable notes
-├── sources/               material as received
-├── work/                  analyses in rounds · plan.md
-├── knowledge/             nodes + index.md (the map)
-├── artifacts/             finished outputs
-├── archive/               outdated, path mirrored
-├── sessions/              session notes · _brief.md
-├── capabilities/          registry · tools/ · connectors/ · flows/
-└── .claude/               commands · skills · agents · rules · hooks · settings
-```
-</details>
-
-<details>
-<summary><b>Commands</b></summary>
-
-| Command | What it does |
-|---|---|
-| `/start` | Opens a session: state, files to review, drafts, proposals from the plan. |
-| `/close` | Closes a session: leftovers, session note, plan for tomorrow, brief. |
-| `/tacm setup` | First configuration of a space. |
-| `/tacm change` | Reshapes nodes, map, profile or capabilities. |
-| `/tacm flow` | Designs a repeatable multi-stage flow. |
-| `/flow run <name>` · `/flow status` | Runs a flow · shows its last run. |
-
-Tool: `python3 capabilities/tools/tacm.py check | stamp | affects | map | drafts`.
-</details>
-
-## 📐 Specification
-
-The methodology lives where the agent reads it, inside the TACM skill of every space:
-
-- [Methodology](template/.claude/skills/shaping-tacm-spaces/references/methodology.md): zones, nodes, map, relations, blocks, impact analysis, the orchestrator.
-- [Profiles](template/.claude/skills/shaping-tacm-spaces/references/profiles.md): eight starter maps and how to compose your own.
-- [Flows](template/.claude/skills/shaping-tacm-spaces/references/flows.md): stages, gates, HITL levels, triggers.
-- [Orchestrator](template/CLAUDE.md): the rules the agent follows in every session.
 
 ## 🗺️ Roadmap
 
-- ✅ **1.0**: Claude Code spaces with zones, a knowledge graph with impact analysis, profiles, sessions, save points, a configurator and flows.
-- 🔜 **Next**: a model-agnostic edition (`AGENTS.md` core with adapters for other agents), richer document ingestion (manuals and specifications broken into chapters readable by both model and human), and advanced multi-stage workflows.
+- ✅ **1.0**: zones, knowledge graph with impact analysis, profiles, sessions, save points, configurator, flows.
+- ✅ **1.1**: Explore → Know → Build, builds here or in another repo, ripple, context packs, live map,
+  status line, receipt, capturing sources, tool proposals, installer with safe upgrades.
+- 🔜 **Next**: a local app for the space (map, review queue, sessions), paired sessions (a research
+  session and a build session talking to each other), install as a Claude Code plugin, a
+  model-agnostic core (`AGENTS.md` with adapters), richer document ingestion.
 - 🏢 **For organisations**: guided implementations of TACM in teams and companies.
+
+## 🤝 Contributing
+
+Issues, profiles for new kinds of work and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+Changes are listed in [CHANGELOG.md](CHANGELOG.md). Security: [SECURITY.md](SECURITY.md).
 
 ## 📄 License
 
-[Apache License 2.0](LICENSE): free to use, change and build on, also commercially. Keep the [NOTICE](NOTICE) file in copies and forks. The license does not grant use of the names "TACM" or "Ingenious".
+[Apache License 2.0](LICENSE): free to use, change and build on, also commercially. Keep the
+[NOTICE](NOTICE) file in copies and forks. The license does not grant use of the names "TACM"
+or "Ingenious".
 
 Created by **Ingenious Damian Włodarczyk**. Guided implementations of TACM in teams and companies: Ingenious.
 
 ## 🙏 Credits
 
 TACM builds on two open ideas and goes its own way from both:
-[Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) (folder structure as orchestration, staged context) and
-[Open Knowledge Format](https://github.com/GoogleCloudPlatform/open-knowledge-format) (knowledge as markdown with frontmatter, progressive disclosure, provenance).
+[Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology)
+(folder structure as orchestration, staged context) and
+[Open Knowledge Format](https://github.com/GoogleCloudPlatform/open-knowledge-format)
+(knowledge as markdown with frontmatter, progressive disclosure, provenance).
 
 ---
 

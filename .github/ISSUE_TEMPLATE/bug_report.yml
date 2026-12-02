@@ -1,0 +1,23 @@
+name: Bug report
+description: Something in TACM does not work as documented.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what happened instead. Paste the output of the command if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: The smallest steps. A minimal space (a few files) is the best repro.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: "`python3 capabilities/tools/tacm.py version`, Claude Code version, OS"
+    validations:
+      required: true

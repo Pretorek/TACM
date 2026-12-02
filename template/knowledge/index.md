@@ -1,6 +1,6 @@
 # Knowledge map
 
-The single source of how knowledge nodes connect. Relations are written in one
+Know: the single source of how knowledge nodes connect. Relations are written in one
 direction only (`Reads from`); "affects" is computed: `tacm.py affects <node>`.
 
 | Node | Purpose | Reads from | Load when | Save |

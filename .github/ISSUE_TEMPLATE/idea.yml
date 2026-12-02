@@ -1,0 +1,16 @@
+name: Idea or profile
+description: A feature, a new profile (combination of blocks), or a way TACM could fit your kind of work.
+labels: [idea]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: The need
+      description: What kind of work, what is hard today, what would help.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How it could work within TACM's principles (plain files, one map, scripts detect, the human decides).

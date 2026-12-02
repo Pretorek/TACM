@@ -10,3 +10,5 @@ TACM check: 9 file link(s) to review
 - knowledge/warehouse/measurements/2026-08.md --based_on--> knowledge/shared/metrics/otif.md
 - knowledge/warehouse/measurements/2026-09.md --based_on--> knowledge/shared/metrics/otif.md
 - knowledge/warehouse/measurements/2026-10.md --based_on--> knowledge/shared/metrics/otif.md
+
+See who is affected: python3 capabilities/tools/tacm.py ripple

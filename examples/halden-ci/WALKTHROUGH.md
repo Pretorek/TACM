@@ -5,7 +5,9 @@
 How the Operational Excellence team of a (fictional) manufacturer runs its work in a TACM
 space: setup, a normal Monday, and three moments where the space earns its keep.
 Every number and every `tacm.py check` output below comes from the files in this folder;
-replay them with `scenarios/play.sh`.
+replay them with `scenarios/play.py`. The space runs TACM 1.1 (`tacm_version: "1.1"`);
+for a smaller, step-by-step introduction start with the
+[drone power board example](../drone-power-board/WALKTHROUGH.md).
 
 Contents
 1. The team and the problem
@@ -110,18 +112,23 @@ compute with `kpi_calc.py` → signals (**gate: Maya reviews**) → handoff with
 
 ```
 📍 Operational Excellence — EXP-03 result due; October exports land today; OTIF on steering agenda
-📝 5 drafts waiting (3 SIPOCs, metric "complaint reason coverage", OPP-09)
+   ├ EXPLORE  23 sources · 2 analyses active · 3 tasks in Now
+   ├ KNOW     47 files in 10 nodes · 📝 5 drafts (3 SIPOCs, metric "complaint reason coverage", OPP-09)
+   └ BUILD    1 artifact (A3 OPP-01) · no builds
 
-Proposals:
+Next:
 1. Monthly KPI review for October (/flow run monthly-kpi-review)
 2. Judge EXP-03 (look-alike parts) with October data, Jul–Sep baseline
 3. Read the October steering minutes when they arrive
 
-Guide: GUIDE.md
+🧰 tacm.py · kpi_calc.py · ms365 · monthly-kpi-review · writing-a3-reports
+🗺️ Live map: space.html
+
+💬 Just talk: ask, paste a link, ask for research. I save what is worth keeping, always after your yes.
 ```
 
-`/start` read seven small files (maps, brief, notes, plan, registry), ran `tacm.py check`
-(0 to review) and `tacm.py drafts`. It did not open a single measurement or diagnosis.
+`/start` read seven small files (maps, brief, notes, plan, registry), ran `tacm.py status`,
+`check` (0 to review) and `drafts`, and refreshed the live map `space.html`. It did not open a single measurement or diagnosis.
 
 ## 5. Act 1 — the month closes (stream)
 
@@ -161,7 +168,7 @@ remember which conclusions are older than the numbers. The agent reviews each on
 Maya (customer service gets the new 🔴 and the open question), then checks one level
 down: OPP-09 still holds. Check: **0 to review**.
 
-Replay: `scenarios/play.sh 1` · after review: `scenarios/play.sh 1 --resolved`
+Replay: `python3 scenarios/play.py 1` · after review: `python3 scenarios/play.py 1 --resolved`
 
 ## 6. Act 2 — the pilot says no (verification)
 
@@ -198,7 +205,7 @@ confirm if scan failures < 2 % *and* picking accuracy shifts up). The refuted cl
 in knowledge: knowing what is *not* the cause is what stops the same pilot being run again
 next year. Check: **0 to review**.
 
-Replay: `scenarios/play.sh 2` · after review: `scenarios/play.sh 2 --resolved`
+Replay: `python3 scenarios/play.py 2` · after review: `python3 scenarios/play.py 2 --resolved`
 
 ## 7. Act 3 — the definition changes (chain + replication)
 
@@ -221,13 +228,33 @@ TACM check: 9 file link(s) to review
 - knowledge/warehouse/measurements/2026-10.md --based_on--> knowledge/shared/metrics/otif.md
 ```
 
-Nine files in two departments, found by a script in milliseconds. The agent does not
+Nine files in two departments, found by a script in milliseconds. `tacm.py ripple` shows
+how far the change could travel if the reviews change those files too:
+
+```
+✎ knowledge/shared/metrics/otif.md  (changed)
+ ├─ 🔴 knowledge/customer-service/diagnosis/health.md  (based_on)
+ │  └─ ⚪ knowledge/opportunities/OPP-09-complaint-reasons.md  (based_on · draft)
+ ├─ 🔴 knowledge/warehouse/diagnosis/health.md  (based_on)
+ ├─ 🔴 knowledge/warehouse/measurements/2026-04.md  (based_on)
+ │  ├─ ⚪ knowledge/warehouse/diagnosis/root-cause-label-print.md  (based_on · draft)
+ │  │  ├─ ⚪ knowledge/experiments/EXP-04-reprint-labels.md  (verifies · draft)
+ │  │  └─ ⚪ knowledge/opportunities/OPP-07-picking-errors.md  (based_on)
+ │  │     └─ ⚪ knowledge/experiments/EXP-03-look-alike-parts.md  (based_on)
+ │  └─ ⚪ knowledge/warehouse/diagnosis/root-cause-look-alike-parts.md  (based_on · refuted)
+ ├─ 🔴 knowledge/warehouse/measurements/2026-05.md  (based_on)
+ …  (2026-06 to 2026-10 the same)
+
+🔴 review now · ⚪ follows if the parent changes after its review
+```
+
+On the live map (`tacm.py view --open`, button ⚡ Ripple) the same nine files glow red across both departments. The agent does not
 "fix" history: the seven measurement months were true under v1, so they get a one-line
 label ("OTIF v1, not comparable with November onwards"); the warehouse diagnosis gets a
 re-baselining plan; the customer-service diagnosis closes one of its three measurement
 gaps. Check: **0 to review**.
 
-Replay: `scenarios/play.sh 3` · after review: `scenarios/play.sh 3 --resolved`
+Replay: `python3 scenarios/play.py 3` · after review: `python3 scenarios/play.py 3 --resolved`
 
 ## 8. `/close`
 

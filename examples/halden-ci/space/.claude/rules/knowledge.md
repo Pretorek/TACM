@@ -1,9 +1,11 @@
 ---
 paths:
   - "knowledge/**"
+  - "artifacts/**"
+  - "builds/**"
 ---
 
-# Knowledge files
+# Knowledge files (and what stands on them)
 
 Every file in a node has this frontmatter (only `type` is required):
 
@@ -32,8 +34,15 @@ relates_to: []
 - Each node has an `index.md`: a pointer to the map plus one line per file. No relations there.
 - Reviewing a flagged file: read the upstream change and this file, propose an edit or
   "no change", and after approval set `status: stable` and stamp again.
-- `status: refuted` flags everything that stood on this file.
+- `status: refuted` flags everything that stood on this file. A refuted file stays: knowing
+  what is not true stops the same mistake being made twice.
 - `status: review` marks a flagged file whose fix was postponed ("Not now").
 - A `matured` node may hold `status: draft` for a claim or proposal not yet confirmed.
 - A new version of a source is a new file whose frontmatter says `supersedes: [old path]`;
   `tacm.py check` then flags every file still built on the old version.
+
+## Artifacts and builds
+
+Markdown files in `artifacts/` and `builds/` may carry the same frontmatter (`type`, `title`,
+`status`, `based_on`…). Then they are checked like knowledge: when what they stand on
+changes, they are flagged. Every build has `builds/<name>/BUILD.md` (rules: `builds.md`).

@@ -1,0 +1,15 @@
+✎ knowledge/observations/  (stream: new files)
+ └─ 🔴 knowledge/learnings/thermal.md  (based_on)
+
+✎ sources/papers/2026-11-02-nx60r16-datasheet-rev-b.md  (has a newer version)
+ └─ 🔴 knowledge/components/mosfets.md  (based_on)
+    ├─ ⚪ knowledge/components/claim-one-pair-per-phase.md  (based_on · refuted)
+    │  └─ ⚪ knowledge/tests/TEST-01-thermal-continuous.md  (verifies)
+    │     └─ ⚪ knowledge/tests/TEST-02-thermal-two-per-position.md  (based_on · draft)
+    ├─ ⚪ knowledge/components/claim-two-pairs-per-phase.md  (based_on · draft)
+    │  └─ ⚪ builds/power-board/design-notes.md  (based_on)
+    ├─ ⚪ artifacts/design-summary.md  (based_on)
+    ├─ ⚪ builds/power-board/BUILD.md  (based_on)
+    └─ ⚪ builds/power-board/bom.md  (based_on)
+
+🔴 review now · ⚪ follows if the parent changes after its review
