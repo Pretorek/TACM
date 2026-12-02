@@ -30,6 +30,10 @@ connected knowledge, **knows when any of it stops being true**, and gives the ag
 context each task needs. When you're ready, knowledge becomes something built, in the same
 folder or in another repository.
 
+<p align="center">
+  <img src="assets/three-spheres.jpg" alt="Explore → Know → Build: sources and work rounds (Explore) become connected knowledge at a save point (Know), which becomes pages, reports, apps and boards (Build); knowledge gives context for the next round" width="100%">
+</p>
+
 ## ⚡ Why it is different
 
 <table>
@@ -64,6 +68,13 @@ Or stay knowledge you ask for years.
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="50%"><img src="assets/knowledge-truth.jpg" alt="Knowledge that knows when it stops being true: a changed decision flags the requirement and the design summary, then components and the build; tacm.py ripple shows the tree. A script, not a model. Zero tokens." width="100%"></td>
+<td width="50%"><img src="assets/context-pack.jpg" alt="Exactly the context a task needs: a lens picks 5 files out of the whole space into a context pack of about 2.4k tokens; the session receipt shows 4% of the space was read." width="100%"></td>
+</tr>
+</table>
+
 <p align="center">
   <img src="assets/live-map.png" alt="The live map of a TACM space: Explore, Know and Build columns, every file coloured by state, files that need review in red" width="100%">
 </p>
@@ -73,7 +84,7 @@ Hover a file to see its whole chain; ⚡ Ripple shows everything an open change 
 ## 🧩 The problem
 
 <p align="center">
-  <img src="assets/before-after.jpg" alt="Without TACM: every session starts from zero, notes don't connect, changes go stale silently. With TACM: it remembers, connects and flags exactly what changed." width="100%">
+  <img src="assets/before-after.jpg" alt="Without TACM: every session starts from zero, notes don't connect, what you built goes stale silently. With TACM: picks up where you left off, knowledge is connected, flags exactly what changed, down to the build." width="100%">
 </p>
 
 Working with an AI agent on anything serious hits the same four walls:
@@ -201,24 +212,6 @@ Each example has a narrative walkthrough and three acts you can replay; every ou
 comes from the files.
 
 ## ⚙️ How it works
-
-```mermaid
-flowchart LR
-    subgraph EXPLORE
-      S[("sources/")] --> W["work/<br/>rounds"]
-    end
-    subgraph KNOW
-      K["knowledge/<br/>nodes + map"]
-    end
-    subgraph BUILD
-      A["artifacts/"]
-      B["builds/<br/>here or another repo"]
-    end
-    W -->|save point · your yes| K
-    K --> A
-    K --> B
-    K -.->|context pack| W
-```
 
 | | |
 |---|---|
